@@ -1,0 +1,7 @@
+{
+  "name": "HealthScan AI",
+  "description": "Une application futuriste qui analyse visuellement des indicateurs de santé via la caméra.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
